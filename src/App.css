@@ -1,0 +1,31 @@
+.Navbar {
+    padding: 20px;
+    background-color: black;
+    color: red;
+}
+
+.Footer {
+    padding: 30px;
+    background-color: slategray;
+    color: white;
+    text-align: center;
+}
+
+.Hero {
+    padding: 50px;
+    background-color: lightcyan;
+    text-align: center;
+}
+
+.btn {
+    padding: 12px 25px;
+    background-color: black;
+    color: greenyellow;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: tomato;
+    color: black;
+}
